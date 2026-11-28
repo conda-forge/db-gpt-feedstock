@@ -445,6 +445,7 @@ outputs:
         - aiofiles
         - httpx >=0.24.0  # tighter pin than dbgpt-client's unversioned httpx
         - pyparsing
+        - sqlglot >=26.13.2,<27
     tests:
       - python:
           imports:
